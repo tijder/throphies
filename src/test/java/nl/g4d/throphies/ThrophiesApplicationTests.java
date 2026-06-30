@@ -1,4 +1,4 @@
-package cloud.droogers.throphies;
+package nl.g4d.throphies;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

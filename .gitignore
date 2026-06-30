@@ -35,3 +35,14 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### Trophy exports (persoonlijke data — niet committen) ###
+/psn.json
+/steam.json
+/ubisoft.json
+/gog.json
+/*.har
+/all.json
+
+### Gedownloade images (groot — niet committen) ###
+/images/
