@@ -20,7 +20,7 @@ RUN ./gradlew --no-daemon clean nativeCompile -x test
 # --- Runtime stage: minimal distroless base ------------------------------
 # Provides glibc + zlib that the dynamically-linked native image needs, runs as
 # a non-root user, and carries no shell/package manager (small attack surface).
-FROM gcr.io/distroless/base-debian12:nonroot
+FROM gcr.io/distroless/base-debian13:nonroot
 
 COPY --from=build /build/build/native/nativeCompile/throphies /app/throphies
 
