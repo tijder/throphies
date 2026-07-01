@@ -1,0 +1,17 @@
+# Keep the build context small & free of personal data.
+.git
+.github
+.gradle
+build
+HELP.md
+README.md
+
+# Trophy exports & downloaded images (personal data / large — never in image)
+images
+*.json
+*.har
+
+# IDE
+.idea
+.vscode
+*.iml
